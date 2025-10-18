@@ -4,11 +4,7 @@ import WeatherCard from "@/components/WeatherCard";
 import { useToast } from "@/hooks/use-toast";
 import { Cloud } from "lucide-react";
 
-// You'll need to add your OpenWeather API key here
-// Recommended: use a Vite env var named VITE_OPENWEATHER_API_KEY and access it via
-// `const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY as string;`
-// For quick local testing you can set the value below (but don't commit real keys).
-// const API_KEY: string = "1e86daa6f0788fdb77f2a9732dc6ff3a";
+
 const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY;
 const API_URL = "https://api.openweathermap.org/data/2.5/weather";
 
@@ -40,8 +36,6 @@ const Index = () => {
   const { toast } = useToast();
 
   const fetchWeather = async (city: string) => {
-    // Consider empty or placeholder values invalid. If you switch to an env var,
-    // set the placeholder below to the literal you expect (e.g. "YOUR_OPENWEATHER_API_KEY").
     const PLACEHOLDER = "YOUR_OPENWEATHER_API_KEY";
     if (!API_KEY || API_KEY === PLACEHOLDER) {
       toast({
