@@ -1,73 +1,106 @@
-# Welcome to your Lovable project
+WeatherNow - Real-Time Weather Application
 
-## Project info
+A sleek and responsive web application that provides real-time weather data for any city in the world. Built with modern web technologies, WeatherNow delivers a fast, intuitive, and clean user experience.
 
-**URL**: https://lovable.dev/projects/5aaa27cb-cd08-479d-979f-45c2bb95f63a
+✨ Key Features
 
-## How can I edit this code?
+Real-Time Weather Data: Fetches and displays up-to-the-minute weather information including temperature, humidity, wind speed, and conditions.
 
-There are several ways of editing your application.
+Dynamic City Search: Instantly search for any city worldwide to get its current weather forecast.
 
-**Use Lovable**
+Responsive Design: A mobile-first approach ensures a seamless experience on all devices, from desktops to smartphones.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/5aaa27cb-cd08-479d-979f-45c2bb95f63a) and start prompting.
+Clean & Modern UI: A minimalist interface designed for clarity and ease of use.
 
-Changes made via Lovable will be committed automatically to this repo.
+Robust Error Handling: Gracefully manages invalid search queries or API connection issues, providing clear feedback to the user.
 
-**Use your preferred IDE**
+Type-Safe Codebase: Built with TypeScript to ensure reliability and maintainability.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+🛠️ Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+This project was built using the following technologies:
 
-Follow these steps:
+Frontend: React
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Language: TypeScript
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Build Tool: Vite
 
-# Step 3: Install the necessary dependencies.
-npm i
+Styling: CSS Modules / Tailwind CSS (<- choose one or specify)
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+API: OpenWeatherMap REST API
+
+🚀 Getting Started
+
+Follow these instructions to get a local copy of the project up and running for development and testing purposes.
+
+Prerequisites
+
+Node.js (v18 or later recommended)
+
+npm or yarn package manager
+
+An API key from OpenWeatherMap
+
+Installation & Setup
+
+Clone the repository:
+
+git clone [https://github.com/your-username/weather_now.git](https://github.com/your-username/weather_now.git)
+cd weathernow
+
+
+Install dependencies:
+
+npm install
+# or
+yarn install
+
+
+Set up environment variables:
+
+Create a new file named .env in the root of your project directory.
+
+Add your OpenWeatherMap API key to this file as shown below:
+
+VITE_OPENWEATHER_API_KEY=your_api_key_here
+
+
+Note: The VITE_ prefix is required for environment variables to be exposed to the client-side code in a Vite project.
+
+Run the development server:
+
 npm run dev
-```
+# or
+yarn dev
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The application should now be running on http://localhost:5173 (or another port if specified).
 
-**Use GitHub Codespaces**
+📂 Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+The project follows a standard Vite + React project structure:
 
-## What technologies are used for this project?
+weathernow/
+├── public/              # Static assets
+├── src/
+│   ├── assets/          # Images, fonts, etc.
+│   ├── components/      # Reusable React components
+│   ├── hooks/           # Custom React hooks
+│   ├── services/        # API call logic
+│   ├── types/           # TypeScript type definitions
+│   ├── App.tsx          # Main application component
+│   └── main.tsx         # Entry point
+├── .env                 # Environment variables (not committed)
+├── index.html           # HTML entry point
+├── package.json
+└── README.md
 
-This project is built with:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+📧 Contact
 
-## How can I deploy this project?
+Shaurya Kumar Singh
 
-Simply open [Lovable](https://lovable.dev/projects/5aaa27cb-cd08-479d-979f-45c2bb95f63a) and click on Share -> Publish.
+GitHub: @ShauryaKumarSingh 
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Email: singhshaurya403@gmail.com
